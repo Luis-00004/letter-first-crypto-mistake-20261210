@@ -1,0 +1,9 @@
+Hey,
+
+I know that stomach-drop. You sent it to the wrong network, then kept refreshing the transaction hash like it might bounce back the way a wrong email does. It won't. The silence after is the worst part — not the money, just knowing it was your own tap, not the market.
+
+Here's the one thing worth keeping: send a tiny test amount first, and check the first and last characters of the address before the real send. Thirty seconds, and the big send gets boring. Boring is good.
+
+Almost everyone makes this mistake once. Almost nobody makes it twice. You're not a careless person — you just found where the cliff edge is. Keep going, smaller and slower. I'm right here.
+
+— me
